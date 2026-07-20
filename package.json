@@ -18,7 +18,7 @@
     "package": "rollup --config rollup.config.js"
   },
   "dependencies": {
-    "@actions/core": "^1.11.1",
+    "@actions/core": "^3.0.1",
     "@actions/github": "^6.0.1",
     "parse-duration": "^2.1.4"
   },
